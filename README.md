@@ -47,6 +47,7 @@ AYN Thor 같은 안드로이드 휴대용 게임기에 맞춰 최적화했습니
 | 슈퍼로봇대전 XO | 60FPS |
 | 철권 태그 토너먼트 2 | 60FPS |
 | 데드 오어 얼라이브 4 | 60FPS |
+| 데드 오어 얼라이브 5 얼티밋 | 60FPS |
 | 럼블로즈 XX | 60FPS |
 | 헤일로 3 | 30FPS |
 | 프로젝트 고담 레이싱 4 | 30FPS |
@@ -135,6 +136,7 @@ It is optimized for Android gaming handhelds such as the AYN Thor.
 | Super Robot Taisen XO | 60 FPS |
 | Tekken Tag Tournament 2 | 60 FPS |
 | Dead or Alive 4 | 60 FPS |
+| Dead or Alive 5 Ultimate | 60 FPS |
 | Rumble Roses XX | 60 FPS |
 | Halo 3 | 30 FPS |
 | Project Gotham Racing 4 | 30 FPS |
@@ -223,6 +225,7 @@ AYN Thor のような Android 携帯ゲーム機に合わせて最適化して�
 | スーパーロボット大戦XO | 60FPS |
 | 鉄拳タッグトーナメント2 | 60FPS |
 | デッド オア アライブ 4 | 60FPS |
+| デッド オア アライブ 5 アルティメット | 60FPS |
 | ランブルローズ XX | 60FPS |
 | Halo 3 | 30FPS |
 | プロジェクト ゴッサム レーシング 4 | 30FPS |
@@ -311,6 +314,7 @@ aedurappa
 | Super Robot Taisen XO | 60 FPS |
 | Tekken Tag Tournament 2 | 60 FPS |
 | Dead or Alive 4 | 60 FPS |
+| Dead or Alive 5 Ultimate | 60 FPS |
 | Rumble Roses XX | 60 FPS |
 | Halo 3 | 30 FPS |
 | Project Gotham Racing 4 | 30 FPS |
