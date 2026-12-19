@@ -1,0 +1,353 @@
+# 360 Bones
+
+**한국어** · [English](#english) · [日本語](#japanese) · [Tiếng Việt](#tieng-viet)
+
+<a id="korean"></a>
+## 한국어
+
+360 Bones는 Xbox 360 에뮬레이터 [Xenia Canary](https://github.com/xenia-canary/xenia-canary)를 바탕으로 만든 안드로이드용 에뮬레이터입니다.
+AYN Thor 같은 안드로이드 휴대용 게임기에 맞춰 최적화했습니다.
+
+### 주요 기능
+
+**최적화**
+- CPU 변환과 GPU 처리를 모바일 기기에 맞게 최적화해 사용량을 줄였습니다.
+- 게임을 시작하기 전에 셰이더를 미리 만들어, 게임 중 끊김을 줄입니다.
+- 30/60FPS 게임의 프레임을 고른 간격으로 표시합니다.
+
+**본즈 드라이버 내장**
+- Adreno GPU용 Mesa Turnip 드라이버를 최적화해서 앱에 넣어 두었습니다. (안드로이드 13 이상)
+- 앱은 그대로 두고 드라이버만 최신 버전으로 업데이트할 수 있습니다.
+- 다른 Turnip 드라이버(ZIP)를 추가해 쓸 수도 있습니다.
+
+**화면**
+- 내부 해상도 0.5배~2배
+- 업스케일링: AMD CAS, AMD FSR 1, Snapdragon GSR
+- 안티앨리어싱: FXAA, SMAA
+- 프레임 생성(LSFG) 2배~4배. 직접 구입한 Lossless Scaling의 Lossless.dll이 필요합니다.
+- 30프레임으로 제한된 게임의 60프레임 해제
+
+**게임**
+- 게임 업데이트와 DLC 설치
+- 2인용 플레이
+- 내장·외장 컨트롤러, 화면 가상 패드, 버튼 바꾸기
+- 게임별 설정과 권장값
+- Xbox 프로필 여러 개, 세이브는 프로필마다 따로 저장
+
+**쓰기 편한 화면**
+- 커버 보기와 목록 보기, 즐겨찾기, 최근 실행, 플레이 시간
+- 게임에 들어 있는 그림이나 SteamGridDB 이미지를 썸네일로 사용
+- FPS, CPU·GPU 사용률과 클럭, 사용 전력을 보여 주는 오버레이
+- 한국어, 영어, 일본어, 베트남어, 스페인어
+
+### 확인한 게임
+
+| 게임 | 프레임 |
+|---|---|
+| 슈퍼로봇대전 XO | 60FPS |
+| 철권 태그 토너먼트 2 | 60FPS |
+| 데드 오어 얼라이브 4 | 60FPS |
+| 럼블로즈 XX | 60FPS |
+| 헤일로 3 | 30FPS |
+| 프로젝트 고담 레이싱 4 | 30FPS |
+| 포르자 호라이즌 | 30FPS |
+| 기어즈 오브 워 | 30FPS |
+
+AYN Thor, 1배 해상도 기준이며 장면에 따라 달라질 수 있습니다. 목록에 없는 게임은 실행되지 않거나 문제가 있을 수 있습니다.
+
+### 필요한 환경
+
+| | 조건 |
+|---|---|
+| 안드로이드 | 11 이상 (본즈 드라이버는 13 이상) |
+| GPU | Adreno 권장 |
+| 게임 형식 | ISO, XEX, ZAR, GOD |
+
+안드로이드 13보다 낮거나 Adreno가 아닌 기기에서는 기기에 들어 있는 드라이버로 실행되며, 화면이 제대로 나오지 않을 수 있습니다.
+
+### 설치
+
+1. [Releases](https://github.com/aedurappa/360Bones/releases)에서 최신 `360Bones-x.xx.apk`를 받아 설치합니다.
+2. 앱을 실행하고 게임이 들어 있는 폴더를 고릅니다.
+3. 새 버전이 나오면 첫 화면의 업데이트 버튼으로 바로 설치할 수 있습니다.
+
+게임에서 튕기거나 화면이 이상하면 게임을 고르고 Y 버튼 › 속도와 호환성에서 옵션을 바꿔 보세요.
+
+### 관련 저장소
+
+- 본즈 드라이버: https://github.com/aedurappa/BonesTurnipDriver
+
+### 라이선스
+
+- 에뮬레이터 코어는 Xenia Canary(BSD 라이선스)를 바탕으로 합니다. 사용한 오픈소스와 라이선스는 [LICENSES.txt](LICENSES.txt)에 있습니다.
+- FFmpeg와 libmspack(LGPL 2.1)의 소스는 각 릴리스의 LGPL-sources 파일에 있습니다.
+- 게임과 Lossless.dll은 들어 있지 않습니다. 직접 소유한 것만 사용해 주세요.
+- 이 프로젝트는 Microsoft, Xenia 개발팀, Lossless Scaling 개발자와 관련이 없습니다.
+
+### 만든 사람
+
+aedurappa
+
+---
+
+<a id="english"></a>
+## English
+
+360 Bones is an Android emulator based on the Xbox 360 emulator [Xenia Canary](https://github.com/xenia-canary/xenia-canary).
+It is optimized for Android gaming handhelds such as the AYN Thor.
+
+### Main features
+
+**Optimization**
+- CPU translation and GPU processing are optimized for mobile devices to lower their usage.
+- Shaders are prepared before a game starts, to reduce stutter during play.
+- Frames of 30/60 FPS games are shown at even intervals.
+
+**Bones Driver built in**
+- An optimized build of the Mesa Turnip driver for Adreno GPUs is included in the app. (Android 13 or later)
+- The driver alone can be updated to the latest version, without updating the app.
+- Other Turnip drivers (ZIP) can be added too.
+
+**Picture**
+- Internal resolution from 0.5x to 2x
+- Upscaling: AMD CAS, AMD FSR 1, Snapdragon GSR
+- Anti-aliasing: FXAA, SMAA
+- Frame generation (LSFG) from 2x to 4x. Needs Lossless.dll from your own copy of Lossless Scaling.
+- 60 FPS unlock for games limited to 30 FPS
+
+**Games**
+- Installation of game updates and DLC
+- Two players
+- Built-in and external controllers, on-screen controls, button mapping
+- Settings and recommended values for each game
+- Several Xbox profiles, each with its own saves
+
+**Easy to use**
+- Cover view and list view, favorites, recently played, play time
+- Pictures from the games or from SteamGridDB as thumbnails
+- An overlay with FPS, CPU and GPU usage and clocks, and power consumption
+- Korean, English, Japanese, Vietnamese and Spanish
+
+### Tested games
+
+| Game | Frame rate |
+|---|---|
+| Super Robot Taisen XO | 60 FPS |
+| Tekken Tag Tournament 2 | 60 FPS |
+| Dead or Alive 4 | 60 FPS |
+| Rumble Roses XX | 60 FPS |
+| Halo 3 | 30 FPS |
+| Project Gotham Racing 4 | 30 FPS |
+| Forza Horizon | 30 FPS |
+| Gears of War | 30 FPS |
+
+On the AYN Thor at 1x resolution. Frame rates may vary by scene. Games not listed may not run or may have problems.
+
+### Requirements
+
+| | |
+|---|---|
+| Android | 11 or later (13 or later for Bones Driver) |
+| GPU | Adreno recommended |
+| Game formats | ISO, XEX, ZAR, GOD |
+
+On devices below Android 13 or without an Adreno GPU, the driver of the device is used, and the picture may not be correct.
+
+### Installation
+
+1. Download the latest `360Bones-x.xx.apk` from [Releases](https://github.com/aedurappa/360Bones/releases) and install it.
+2. Start the app and choose the folder with your games.
+3. New versions can be installed with the Update button on the home screen.
+
+If a game crashes or looks wrong, select it, press Y and try the options in "Speed and compatibility".
+
+### Related repository
+
+- Bones Driver: https://github.com/aedurappa/BonesTurnipDriver
+
+### License
+
+- The emulator core is based on Xenia Canary (BSD license). The open source software used and its licenses are in [LICENSES.txt](LICENSES.txt).
+- The source of FFmpeg and libmspack (LGPL 2.1) is in the LGPL-sources file of each release.
+- Games and Lossless.dll are not included. Please use only what you own.
+- This project is not affiliated with Microsoft, the Xenia developers or the developer of Lossless Scaling.
+
+### Author
+
+aedurappa
+
+---
+
+<a id="japanese"></a>
+## 日本語
+
+360 Bones は、Xbox 360 エミュレーター [Xenia Canary](https://github.com/xenia-canary/xenia-canary) をベースにした Android 用エミュレーターです。
+AYN Thor のような Android 携帯ゲーム機に合わせて最適化しています。
+
+### 主な機能
+
+**最適化**
+- CPU の変換と GPU の処理をモバイル端末向けに最適化し、使用量を減らしました。
+- ゲームを始める前にシェーダーを準備し、プレイ中のカクつきを減らします。
+- 30/60FPS のゲームのフレームを均等な間隔で表示します。
+
+**Bones Driver 内蔵**
+- 最適化してビルドした Adreno GPU 用 Mesa Turnip ドライバーをアプリに同梱しています。(Android 13 以上)
+- アプリはそのままで、ドライバーだけを最新版にアップデートできます。
+- 他の Turnip ドライバー (ZIP) を追加して使うこともできます。
+
+**画面**
+- 内部解像度 0.5 倍〜2 倍
+- アップスケーリング: AMD CAS、AMD FSR 1、Snapdragon GSR
+- アンチエイリアス: FXAA、SMAA
+- フレーム生成 (LSFG) 2 倍〜4 倍。ご自身で購入した Lossless Scaling の Lossless.dll が必要です。
+- 30 フレームに制限されたゲームの 60 フレーム解除
+
+**ゲーム**
+- ゲームのアップデートと DLC のインストール
+- 2人プレイ
+- 内蔵・外付けコントローラー、画面上のパッド、ボタン割り当ての変更
+- ゲームごとの設定と推奨値
+- 複数の Xbox プロフィール。セーブデータはプロフィールごとに保存
+
+**使いやすい画面**
+- カバー表示とリスト表示、お気に入り、最近のプレイ、プレイ時間
+- ゲーム内の画像や SteamGridDB の画像をサムネイルに使用
+- FPS、CPU・GPU の使用率とクロック、消費電力を表示するオーバーレイ
+- 韓国語、英語、日本語、ベトナム語、スペイン語
+
+### 確認済みのゲーム
+
+| ゲーム | フレームレート |
+|---|---|
+| スーパーロボット大戦XO | 60FPS |
+| 鉄拳タッグトーナメント2 | 60FPS |
+| デッド オア アライブ 4 | 60FPS |
+| ランブルローズ XX | 60FPS |
+| Halo 3 | 30FPS |
+| プロジェクト ゴッサム レーシング 4 | 30FPS |
+| Forza Horizon | 30FPS |
+| Gears of War | 30FPS |
+
+AYN Thor、解像度 1 倍での値で、場面によって変わることがあります。一覧にないゲームは、起動しないか問題が起きる場合があります。
+
+### 必要な環境
+
+| | 条件 |
+|---|---|
+| Android | 11 以上 (Bones Driver は 13 以上) |
+| GPU | Adreno 推奨 |
+| ゲームの形式 | ISO、XEX、ZAR、GOD |
+
+Android 13 未満、または Adreno 以外の端末では、端末に入っているドライバーで動作し、画面が正しく表示されないことがあります。
+
+### インストール
+
+1. [Releases](https://github.com/aedurappa/360Bones/releases) から最新の `360Bones-x.xx.apk` をダウンロードしてインストールします。
+2. アプリを起動し、ゲームが入っているフォルダーを選びます。
+3. 新しいバージョンは、ホーム画面の「アップデート」ボタンからそのままインストールできます。
+
+ゲームが落ちたり画面がおかしいときは、ゲームを選んで Y ボタンを押し、「速度と互換性」のオプションを変えてみてください。
+
+### 関連リポジトリ
+
+- Bones Driver: https://github.com/aedurappa/BonesTurnipDriver
+
+### ライセンス
+
+- エミュレーターのコアは Xenia Canary (BSD ライセンス) をベースにしています。使用しているオープンソースとライセンスは [LICENSES.txt](LICENSES.txt) にあります。
+- FFmpeg と libmspack (LGPL 2.1) のソースは、各リリースの LGPL-sources ファイルにあります。
+- ゲームと Lossless.dll は含まれていません。ご自身で所有しているものだけをご利用ください。
+- このプロジェクトは Microsoft、Xenia 開発チーム、Lossless Scaling の開発者とは関係ありません。
+
+### 制作者
+
+aedurappa
+
+---
+
+<a id="tieng-viet"></a>
+## Tiếng Việt
+
+360 Bones là trình giả lập cho Android, dựa trên trình giả lập Xbox 360 [Xenia Canary](https://github.com/xenia-canary/xenia-canary).
+Ứng dụng được tối ưu cho các máy chơi game cầm tay Android như AYN Thor.
+
+### Tính năng chính
+
+**Tối ưu**
+- Phần dịch lệnh CPU và xử lý GPU được tối ưu cho thiết bị di động để giảm mức sử dụng.
+- Chuẩn bị shader trước khi vào game để giảm giật khi chơi.
+- Khung hình của game 30/60 FPS được hiển thị với khoảng cách đều.
+
+**Tích hợp sẵn Bones Driver**
+- Ứng dụng có sẵn bản Mesa Turnip đã tối ưu cho GPU Adreno. (Android 13 trở lên)
+- Có thể cập nhật riêng driver lên bản mới nhất mà không cần cập nhật ứng dụng.
+- Cũng có thể thêm các driver Turnip khác (ZIP).
+
+**Hình ảnh**
+- Độ phân giải nội bộ từ 0.5x đến 2x
+- Nâng cấp hình ảnh: AMD CAS, AMD FSR 1, Snapdragon GSR
+- Khử răng cưa: FXAA, SMAA
+- Tạo khung hình (LSFG) từ 2x đến 4x. Cần file Lossless.dll từ bản Lossless Scaling do chính bạn mua.
+- Mở khóa 60 FPS cho các game bị giới hạn ở 30 FPS
+
+**Game**
+- Cài đặt bản cập nhật game và DLC
+- Chơi 2 người
+- Tay cầm tích hợp và tay cầm ngoài, nút điều khiển trên màn hình, đổi nút
+- Cài đặt và giá trị khuyên dùng cho từng game
+- Nhiều hồ sơ Xbox, mỗi hồ sơ có file save riêng
+
+**Giao diện dễ dùng**
+- Xem theo ảnh bìa hoặc danh sách, mục yêu thích, chơi gần đây, thời gian chơi
+- Dùng ảnh có trong game hoặc ảnh từ SteamGridDB làm ảnh thu nhỏ
+- Lớp phủ hiển thị FPS, mức sử dụng và xung nhịp CPU/GPU, điện năng tiêu thụ
+- Tiếng Hàn, Anh, Nhật, Việt và Tây Ban Nha
+
+### Game đã kiểm tra
+
+| Game | Tốc độ khung hình |
+|---|---|
+| Super Robot Taisen XO | 60 FPS |
+| Tekken Tag Tournament 2 | 60 FPS |
+| Dead or Alive 4 | 60 FPS |
+| Rumble Roses XX | 60 FPS |
+| Halo 3 | 30 FPS |
+| Project Gotham Racing 4 | 30 FPS |
+| Forza Horizon | 30 FPS |
+| Gears of War | 30 FPS |
+
+Đo trên AYN Thor ở độ phân giải 1x, có thể thay đổi tùy cảnh. Game không có trong danh sách có thể không chạy hoặc gặp lỗi.
+
+### Yêu cầu
+
+| | Điều kiện |
+|---|---|
+| Android | 11 trở lên (Bones Driver cần 13 trở lên) |
+| GPU | Khuyên dùng Adreno |
+| Định dạng game | ISO, XEX, ZAR, GOD |
+
+Trên thiết bị dưới Android 13 hoặc không có GPU Adreno, ứng dụng dùng driver có sẵn của máy và hình ảnh có thể không đúng.
+
+### Cài đặt
+
+1. Tải `360Bones-x.xx.apk` mới nhất từ [Releases](https://github.com/aedurappa/360Bones/releases) và cài đặt.
+2. Mở ứng dụng và chọn thư mục chứa game.
+3. Khi có bản mới, cài trực tiếp bằng nút Cập nhật ở màn hình chính.
+
+Nếu game bị văng hoặc hình ảnh bất thường, hãy chọn game, bấm Y và thử các tùy chọn trong "Tốc độ và tương thích".
+
+### Kho liên quan
+
+- Bones Driver: https://github.com/aedurappa/BonesTurnipDriver
+
+### Giấy phép
+
+- Lõi giả lập dựa trên Xenia Canary (giấy phép BSD). Các phần mềm nguồn mở được dùng và giấy phép của chúng nằm trong [LICENSES.txt](LICENSES.txt).
+- Mã nguồn của FFmpeg và libmspack (LGPL 2.1) nằm trong file LGPL-sources của mỗi bản phát hành.
+- Không kèm game và Lossless.dll. Vui lòng chỉ dùng những gì bạn sở hữu.
+- Dự án này không liên quan đến Microsoft, nhóm phát triển Xenia hay nhà phát triển Lossless Scaling.
+
+### Tác giả
+
+aedurappa
