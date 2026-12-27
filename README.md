@@ -12,7 +12,7 @@ AYN Thor 같은 안드로이드 휴대용 게임기에 맞춰 최적화했습니
 
 **최적화**
 - CPU 변환과 GPU 처리를 모바일 기기에 맞게 최적화해 사용량을 줄였습니다.
-- 게임을 시작하기 전에 셰이더를 미리 만들어, 게임 중 끊김을 줄입니다.
+- 셰이더 미리 만들기: 게임을 시작하기 전과 게임 중에 셰이더를 미리 만들어 두어, 처음 보는 장면에서 생기는 초반 끊김을 줄입니다.
 - 30/60FPS 게임의 프레임을 고른 간격으로 표시합니다.
 
 **본즈 드라이버 내장**
@@ -33,6 +33,13 @@ AYN Thor 같은 안드로이드 휴대용 게임기에 맞춰 최적화했습니
 - 내장·외장 컨트롤러, 화면 가상 패드, 버튼 바꾸기
 - 게임별 설정과 권장값
 - Xbox 프로필 여러 개, 세이브는 프로필마다 따로 저장
+- 상태 저장·불러오기: 게임마다 슬롯 5개, 핫키 모드와 메뉴 모드
+- 여러 장짜리 게임은 하나로 보여 주고 디스크 교체도 지원
+
+**아래 화면 (AYN Thor 같은 두 화면 기기)**
+- 게임 중 아래 화면에 FPS·사용률 정보와 설정을 띄웁니다.
+- 맵처럼 크게 보고 싶은 부분을 골라 아래 화면에 크게 띄우는 화면 복사
+- 상태 저장 슬롯
 
 **쓰기 편한 화면**
 - 커버 보기와 목록 보기, 즐겨찾기, 최근 실행, 플레이 시간
@@ -49,10 +56,31 @@ AYN Thor 같은 안드로이드 휴대용 게임기에 맞춰 최적화했습니
 | 데드 오어 얼라이브 4 | 60FPS |
 | 데드 오어 얼라이브 5 얼티밋 | 60FPS |
 | 럼블로즈 XX | 60FPS |
+| 데빌 메이 크라이 4 | 60FPS |
+| 아머드 코어 포 앤서 | 60FPS |
+| 포르자 모터스포츠 2 | 60FPS |
+| 포르자 모터스포츠 3 | 60FPS |
+| 포르자 모터스포츠 4 | 60FPS |
+| Z.O.E HD (1·2편) | 60FPS |
+| 진북두무쌍 | 60FPS |
+| 닌자 가이덴 2 | 60FPS |
+| 스타 오션 4 | 60FPS (컷씬 30FPS) |
 | 헤일로 3 | 30FPS |
 | 프로젝트 고담 레이싱 4 | 30FPS |
 | 포르자 호라이즌 | 30FPS |
 | 기어즈 오브 워 | 30FPS |
+| 니드 포 스피드 더 런 | 30FPS |
+| 블루 드래곤 | 30FPS |
+| 데드 라이징 | 30FPS |
+| 불릿 위치 | 30FPS |
+| 니어 게슈탈트 | 30FPS |
+| 세인츠 로우 | 30FPS |
+| 아수라의 분노 | 30FPS |
+| 스타워즈 포스 언리쉬드 | 30FPS |
+| 스파이더맨 섀터드 디멘션 | 30FPS |
+| 레고 마블 슈퍼히어로즈 | 30FPS |
+| 스테이트 오브 디케이 | 30FPS |
+| GTA4 | 30+FPS |
 
 AYN Thor, 1배 해상도 기준이며 장면에 따라 달라질 수 있습니다. 목록에 없는 게임은 실행되지 않거나 문제가 있을 수 있습니다.
 
@@ -62,7 +90,7 @@ AYN Thor, 1배 해상도 기준이며 장면에 따라 달라질 수 있습니�
 |---|---|
 | 안드로이드 | 11 이상 (본즈 드라이버는 13 이상) |
 | GPU | Adreno 권장 |
-| 게임 형식 | ISO, XEX, ZAR, GOD |
+| 게임 형식 | .iso, .xex, .zar, GOD, XBLA 모두 지원 |
 
 안드로이드 13보다 낮거나 Adreno가 아닌 기기에서는 기기에 들어 있는 드라이버로 실행되며, 화면이 제대로 나오지 않을 수 있습니다.
 
@@ -101,7 +129,7 @@ It is optimized for Android gaming handhelds such as the AYN Thor.
 
 **Optimization**
 - CPU translation and GPU processing are optimized for mobile devices to lower their usage.
-- Shaders are prepared before a game starts, to reduce stutter during play.
+- Shader precompilation: shaders are prepared before a game starts and while it runs, to reduce the stutter when a scene is seen for the first time.
 - Frames of 30/60 FPS games are shown at even intervals.
 
 **Bones Driver built in**
@@ -122,6 +150,13 @@ It is optimized for Android gaming handhelds such as the AYN Thor.
 - Built-in and external controllers, on-screen controls, button mapping
 - Settings and recommended values for each game
 - Several Xbox profiles, each with its own saves
+- Save states: 5 slots per game, with a hotkey mode and a menu mode
+- Games on several discs shown as one, with disc changes
+
+**Lower screen (dual-screen devices such as the AYN Thor)**
+- FPS and usage information and settings on the lower screen during play
+- Screen copies: choose a part of the picture, such as the map, to show it large on the lower screen
+- Save state slots
 
 **Easy to use**
 - Cover view and list view, favorites, recently played, play time
@@ -138,10 +173,31 @@ It is optimized for Android gaming handhelds such as the AYN Thor.
 | Dead or Alive 4 | 60 FPS |
 | Dead or Alive 5 Ultimate | 60 FPS |
 | Rumble Roses XX | 60 FPS |
+| Devil May Cry 4 | 60 FPS |
+| Armored Core: For Answer | 60 FPS |
+| Forza Motorsport 2 | 60 FPS |
+| Forza Motorsport 3 | 60 FPS |
+| Forza Motorsport 4 | 60 FPS |
+| Zone of the Enders HD Collection (1 and 2) | 60 FPS |
+| Fist of the North Star: Ken's Rage 2 | 60 FPS |
+| Ninja Gaiden II | 60 FPS |
+| Star Ocean: The Last Hope | 60 FPS (cutscenes 30 FPS) |
 | Halo 3 | 30 FPS |
 | Project Gotham Racing 4 | 30 FPS |
 | Forza Horizon | 30 FPS |
 | Gears of War | 30 FPS |
+| Need for Speed: The Run | 30 FPS |
+| Blue Dragon | 30 FPS |
+| Dead Rising | 30 FPS |
+| Bullet Witch | 30 FPS |
+| NieR Gestalt | 30 FPS |
+| Saints Row | 30 FPS |
+| Asura's Wrath | 30 FPS |
+| Star Wars: The Force Unleashed | 30 FPS |
+| Spider-Man: Shattered Dimensions | 30 FPS |
+| LEGO Marvel Super Heroes | 30 FPS |
+| State of Decay | 30 FPS |
+| Grand Theft Auto IV | 30+ FPS |
 
 On the AYN Thor at 1x resolution. Frame rates may vary by scene. Games not listed may not run or may have problems.
 
@@ -151,7 +207,7 @@ On the AYN Thor at 1x resolution. Frame rates may vary by scene. Games not liste
 |---|---|
 | Android | 11 or later (13 or later for Bones Driver) |
 | GPU | Adreno recommended |
-| Game formats | ISO, XEX, ZAR, GOD |
+| Game formats | .iso, .xex, .zar, GOD and XBLA, all supported |
 
 On devices below Android 13 or without an Adreno GPU, the driver of the device is used, and the picture may not be correct.
 
@@ -190,7 +246,7 @@ AYN Thor のような Android 携帯ゲーム機に合わせて最適化して�
 
 **最適化**
 - CPU の変換と GPU の処理をモバイル端末向けに最適化し、使用量を減らしました。
-- ゲームを始める前にシェーダーを準備し、プレイ中のカクつきを減らします。
+- シェーダーの事前作成: ゲームを始める前とプレイ中にシェーダーを準備しておき、初めて見る場面で起きるカクつきを減らします。
 - 30/60FPS のゲームのフレームを均等な間隔で表示します。
 
 **Bones Driver 内蔵**
@@ -211,6 +267,13 @@ AYN Thor のような Android 携帯ゲーム機に合わせて最適化して�
 - 内蔵・外付けコントローラー、画面上のパッド、ボタン割り当ての変更
 - ゲームごとの設定と推奨値
 - 複数の Xbox プロフィール。セーブデータはプロフィールごとに保存
+- ステートセーブ・ロード: ゲームごとにスロット 5 つ、ホットキーモードとメニューモード
+- 複数ディスクのゲームはひとつにまとめて表示し、ディスク交換にも対応
+
+**下画面 (AYN Thor などの 2 画面端末)**
+- プレイ中、下画面に FPS・使用率の情報と設定を表示します。
+- 画面コピー: マップなど大きく見たい部分を選び、下画面に大きく表示します。
+- ステートセーブのスロット
 
 **使いやすい画面**
 - カバー表示とリスト表示、お気に入り、最近のプレイ、プレイ時間
@@ -227,10 +290,31 @@ AYN Thor のような Android 携帯ゲーム機に合わせて最適化して�
 | デッド オア アライブ 4 | 60FPS |
 | デッド オア アライブ 5 アルティメット | 60FPS |
 | ランブルローズ XX | 60FPS |
+| デビル メイ クライ 4 | 60FPS |
+| アーマード・コア フォーアンサー | 60FPS |
+| Forza Motorsport 2 | 60FPS |
+| Forza Motorsport 3 | 60FPS |
+| Forza Motorsport 4 | 60FPS |
+| ZONE OF THE ENDERS HD EDITION (1・2) | 60FPS |
+| 真・北斗無双 | 60FPS |
+| NINJA GAIDEN 2 | 60FPS |
+| スターオーシャン4 | 60FPS (ムービー 30FPS) |
 | Halo 3 | 30FPS |
 | プロジェクト ゴッサム レーシング 4 | 30FPS |
 | Forza Horizon | 30FPS |
 | Gears of War | 30FPS |
+| ニード・フォー・スピード ザ・ラン | 30FPS |
+| ブルードラゴン | 30FPS |
+| デッドライジング | 30FPS |
+| バレットウィッチ | 30FPS |
+| ニーア ゲシュタルト | 30FPS |
+| セインツロウ | 30FPS |
+| アスラズ ラース | 30FPS |
+| スター・ウォーズ フォース アンリーシュド | 30FPS |
+| スパイダーマン シャッタード・ディメンション | 30FPS |
+| LEGO マーベル スーパー・ヒーローズ | 30FPS |
+| State of Decay | 30FPS |
+| グランド・セフト・オートIV | 30+FPS |
 
 AYN Thor、解像度 1 倍での値で、場面によって変わることがあります。一覧にないゲームは、起動しないか問題が起きる場合があります。
 
@@ -240,7 +324,7 @@ AYN Thor、解像度 1 倍での値で、場面によって変わることがあ
 |---|---|
 | Android | 11 以上 (Bones Driver は 13 以上) |
 | GPU | Adreno 推奨 |
-| ゲームの形式 | ISO、XEX、ZAR、GOD |
+| ゲームの形式 | .iso、.xex、.zar、GOD、XBLA すべてに対応 |
 
 Android 13 未満、または Adreno 以外の端末では、端末に入っているドライバーで動作し、画面が正しく表示されないことがあります。
 
@@ -279,7 +363,7 @@ aedurappa
 
 **Tối ưu**
 - Phần dịch lệnh CPU và xử lý GPU được tối ưu cho thiết bị di động để giảm mức sử dụng.
-- Chuẩn bị shader trước khi vào game để giảm giật khi chơi.
+- Tạo shader trước: shader được chuẩn bị trước khi vào game và trong lúc chơi, để giảm giật khi gặp một cảnh lần đầu.
 - Khung hình của game 30/60 FPS được hiển thị với khoảng cách đều.
 
 **Tích hợp sẵn Bones Driver**
@@ -300,6 +384,13 @@ aedurappa
 - Tay cầm tích hợp và tay cầm ngoài, nút điều khiển trên màn hình, đổi nút
 - Cài đặt và giá trị khuyên dùng cho từng game
 - Nhiều hồ sơ Xbox, mỗi hồ sơ có file save riêng
+- Lưu trạng thái (save state): 5 ô cho mỗi game, chế độ phím tắt và chế độ menu
+- Game nhiều đĩa được gộp làm một, có hỗ trợ đổi đĩa
+
+**Màn hình dưới (thiết bị hai màn hình như AYN Thor)**
+- Hiển thị thông tin FPS, mức sử dụng và cài đặt trên màn hình dưới khi chơi
+- Sao chép màn hình: chọn một phần hình ảnh, như bản đồ, để hiển thị lớn trên màn hình dưới
+- Các ô lưu trạng thái
 
 **Giao diện dễ dùng**
 - Xem theo ảnh bìa hoặc danh sách, mục yêu thích, chơi gần đây, thời gian chơi
@@ -316,10 +407,31 @@ aedurappa
 | Dead or Alive 4 | 60 FPS |
 | Dead or Alive 5 Ultimate | 60 FPS |
 | Rumble Roses XX | 60 FPS |
+| Devil May Cry 4 | 60 FPS |
+| Armored Core: For Answer | 60 FPS |
+| Forza Motorsport 2 | 60 FPS |
+| Forza Motorsport 3 | 60 FPS |
+| Forza Motorsport 4 | 60 FPS |
+| Zone of the Enders HD Collection (1 and 2) | 60 FPS |
+| Fist of the North Star: Ken's Rage 2 | 60 FPS |
+| Ninja Gaiden II | 60 FPS |
+| Star Ocean: The Last Hope | 60 FPS (cảnh phim 30 FPS) |
 | Halo 3 | 30 FPS |
 | Project Gotham Racing 4 | 30 FPS |
 | Forza Horizon | 30 FPS |
 | Gears of War | 30 FPS |
+| Need for Speed: The Run | 30 FPS |
+| Blue Dragon | 30 FPS |
+| Dead Rising | 30 FPS |
+| Bullet Witch | 30 FPS |
+| NieR Gestalt | 30 FPS |
+| Saints Row | 30 FPS |
+| Asura's Wrath | 30 FPS |
+| Star Wars: The Force Unleashed | 30 FPS |
+| Spider-Man: Shattered Dimensions | 30 FPS |
+| LEGO Marvel Super Heroes | 30 FPS |
+| State of Decay | 30 FPS |
+| Grand Theft Auto IV | 30+ FPS |
 
 Đo trên AYN Thor ở độ phân giải 1x, có thể thay đổi tùy cảnh. Game không có trong danh sách có thể không chạy hoặc gặp lỗi.
 
@@ -329,7 +441,7 @@ aedurappa
 |---|---|
 | Android | 11 trở lên (Bones Driver cần 13 trở lên) |
 | GPU | Khuyên dùng Adreno |
-| Định dạng game | ISO, XEX, ZAR, GOD |
+| Định dạng game | Hỗ trợ tất cả: .iso, .xex, .zar, GOD, XBLA |
 
 Trên thiết bị dưới Android 13 hoặc không có GPU Adreno, ứng dụng dùng driver có sẵn của máy và hình ảnh có thể không đúng.
 
