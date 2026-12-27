@@ -1,6 +1,6 @@
 # 360 Bones
 
-**한국어** · [English](#english) · [日本語](#japanese) · [Tiếng Việt](#tieng-viet)
+**한국어** · [English](#english) · [日本語](#japanese) · [Tiếng Việt](#tieng-viet) · [Español](#espanol)
 
 <a id="korean"></a>
 ## 한국어
@@ -465,5 +465,122 @@ Nếu game bị văng hoặc hình ảnh bất thường, hãy chọn game, bấ
 - Dự án này không liên quan đến Microsoft, nhóm phát triển Xenia hay nhà phát triển Lossless Scaling.
 
 ### Tác giả
+
+aedurappa
+
+---
+
+<a id="espanol"></a>
+## Español
+
+360 Bones es un emulador para Android basado en el emulador de Xbox 360 [Xenia Canary](https://github.com/xenia-canary/xenia-canary).
+Está optimizado para consolas portátiles Android como la AYN Thor.
+
+### Funciones principales
+
+**Optimización**
+- La traducción de CPU y el procesamiento de GPU están optimizados para dispositivos móviles, para reducir su uso.
+- Precompilación de shaders: los shaders se preparan antes de iniciar el juego y mientras se juega, para reducir los tirones al ver una escena por primera vez.
+- Los fotogramas de los juegos a 30/60 FPS se muestran a intervalos regulares.
+
+**Bones Driver incluido**
+- La app incluye una versión optimizada del driver Mesa Turnip para GPU Adreno. (Android 13 o superior)
+- Se puede actualizar solo el driver a la última versión, sin actualizar la app.
+- También se pueden añadir otros drivers Turnip (ZIP).
+
+**Imagen**
+- Resolución interna de 0.5x a 2x
+- Escalado: AMD CAS, AMD FSR 1, Snapdragon GSR
+- Antialiasing: FXAA, SMAA
+- Generación de fotogramas (LSFG) de 2x a 4x. Necesita el Lossless.dll de tu propia copia de Lossless Scaling.
+- Desbloqueo a 60 FPS para juegos limitados a 30 FPS
+
+**Juegos**
+- Instalación de actualizaciones y DLC
+- Dos jugadores
+- Mandos integrados y externos, controles en pantalla, reasignación de botones
+- Ajustes y valores recomendados para cada juego
+- Varios perfiles de Xbox, cada uno con sus propias partidas guardadas
+- Estados guardados: 5 ranuras por juego, con modo de atajos y modo de menú
+- Los juegos de varios discos se muestran como uno solo, con cambio de disco
+
+**Pantalla inferior (dispositivos de dos pantallas como la AYN Thor)**
+- Información de FPS y uso, y ajustes en la pantalla inferior durante el juego
+- Copias de pantalla: elige una parte de la imagen, como el mapa, para verla en grande en la pantalla inferior
+- Ranuras de estados guardados
+
+**Fácil de usar**
+- Vista de portadas y vista de lista, favoritos, jugados recientemente, tiempo de juego
+- Imágenes de los propios juegos o de SteamGridDB como miniaturas
+- Un overlay con FPS, uso y frecuencia de CPU y GPU, y consumo de energía
+- Coreano, inglés, japonés, vietnamita y español
+
+### Juegos probados (Snapdragon 8 Gen 2)
+
+| Juego | Fotogramas |
+|---|---|
+| Super Robot Taisen XO | 60 FPS |
+| Tekken Tag Tournament 2 | 60 FPS |
+| Dead or Alive 4 | 60 FPS |
+| Dead or Alive 5 Ultimate | 60 FPS |
+| Rumble Roses XX | 60 FPS |
+| Devil May Cry 4 | 60 FPS |
+| Armored Core: For Answer | 60 FPS |
+| Forza Motorsport 2 | 60 FPS |
+| Forza Motorsport 3 | 60 FPS |
+| Forza Motorsport 4 | 60 FPS |
+| Zone of the Enders HD Collection (1 y 2) | 60 FPS |
+| Fist of the North Star: Ken's Rage 2 | 60 FPS |
+| Ninja Gaiden II | 60 FPS |
+| Star Ocean: The Last Hope | 60 FPS (cinemáticas 30 FPS) |
+| Halo 3 | 30 FPS |
+| Project Gotham Racing 4 | 30 FPS |
+| Forza Horizon | 30 FPS |
+| Gears of War | 30 FPS |
+| Need for Speed: The Run | 30 FPS |
+| Blue Dragon | 30 FPS |
+| Dead Rising | 30 FPS |
+| Bullet Witch | 30 FPS |
+| NieR Gestalt | 30 FPS |
+| Saints Row | 30 FPS |
+| Asura's Wrath | 30 FPS |
+| Star Wars: The Force Unleashed | 30 FPS |
+| Spider-Man: Shattered Dimensions | 30 FPS |
+| LEGO Marvel Super Heroes | 30 FPS |
+| State of Decay | 30 FPS |
+| Grand Theft Auto IV | 30+ FPS |
+
+En la AYN Thor a resolución 1x. La tasa de fotogramas puede variar según la escena. Los juegos que no aparecen pueden no funcionar o tener problemas.
+
+### Requisitos
+
+| | |
+|---|---|
+| Android | 11 o superior (13 o superior para Bones Driver) |
+| GPU | Se recomienda Adreno |
+| Formatos de juego | .iso, .xex, .zar, GOD y XBLA, todos compatibles |
+
+En dispositivos con Android inferior a 13 o sin GPU Adreno se usa el driver del dispositivo, y la imagen puede no verse bien.
+
+### Instalación
+
+1. Descarga el último `360Bones-x.xx.apk` desde [Releases](https://github.com/aedurappa/360Bones/releases) e instálalo.
+2. Abre la app y elige la carpeta con tus juegos.
+3. Las nuevas versiones se pueden instalar con el botón Actualizar de la pantalla principal.
+
+Si un juego se cierra o se ve mal, selecciónalo, pulsa Y y prueba las opciones de "Velocidad y compatibilidad".
+
+### Repositorio relacionado
+
+- Bones Driver: https://github.com/aedurappa/BonesTurnipDriver
+
+### Licencia
+
+- El núcleo del emulador se basa en Xenia Canary (licencia BSD). El software de código abierto usado y sus licencias están en [LICENSES.txt](LICENSES.txt).
+- El código fuente de FFmpeg y libmspack (LGPL 2.1) está en el archivo LGPL-sources de cada versión.
+- No se incluyen juegos ni Lossless.dll. Usa solo lo que te pertenece.
+- Este proyecto no está afiliado a Microsoft, a los desarrolladores de Xenia ni al desarrollador de Lossless Scaling.
+
+### Autor
 
 aedurappa
