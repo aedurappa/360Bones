@@ -47,7 +47,7 @@ AYN Thor 같은 안드로이드 휴대용 게임기에 맞춰 최적화했습니
 - FPS, CPU·GPU 사용률과 클럭, 사용 전력을 보여 주는 오버레이
 - 한국어, 영어, 일본어, 베트남어, 스페인어
 
-### 확인한 게임
+### 확인한 게임 (Snapdragon8 Gen2 기준)
 
 | 게임 | 프레임 |
 |---|---|
@@ -164,7 +164,7 @@ It is optimized for Android gaming handhelds such as the AYN Thor.
 - An overlay with FPS, CPU and GPU usage and clocks, and power consumption
 - Korean, English, Japanese, Vietnamese and Spanish
 
-### Tested games
+### Tested games (Snapdragon 8 Gen 2)
 
 | Game | Frame rate |
 |---|---|
@@ -281,7 +281,7 @@ AYN Thor のような Android 携帯ゲーム機に合わせて最適化して�
 - FPS、CPU・GPU の使用率とクロック、消費電力を表示するオーバーレイ
 - 韓国語、英語、日本語、ベトナム語、スペイン語
 
-### 確認済みのゲーム
+### 確認済みのゲーム (Snapdragon 8 Gen 2)
 
 | ゲーム | フレームレート |
 |---|---|
@@ -398,7 +398,7 @@ aedurappa
 - Lớp phủ hiển thị FPS, mức sử dụng và xung nhịp CPU/GPU, điện năng tiêu thụ
 - Tiếng Hàn, Anh, Nhật, Việt và Tây Ban Nha
 
-### Game đã kiểm tra
+### Game đã kiểm tra (Snapdragon 8 Gen 2)
 
 | Game | Tốc độ khung hình |
 |---|---|
