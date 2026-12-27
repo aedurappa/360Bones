@@ -80,6 +80,7 @@ AYN Thor 같은 안드로이드 휴대용 게임기에 맞춰 최적화했습니
 | 스파이더맨 섀터드 디멘션 | 30FPS |
 | 레고 마블 슈퍼히어로즈 | 30FPS |
 | 스테이트 오브 디케이 | 30FPS |
+| 다크 소울 프리페어 투 다이 | 30FPS |
 | GTA4 | 30+FPS |
 
 AYN Thor, 1배 해상도 기준이며 장면에 따라 달라질 수 있습니다. 목록에 없는 게임은 실행되지 않거나 문제가 있을 수 있습니다.
@@ -197,6 +198,7 @@ It is optimized for Android gaming handhelds such as the AYN Thor.
 | Spider-Man: Shattered Dimensions | 30 FPS |
 | LEGO Marvel Super Heroes | 30 FPS |
 | State of Decay | 30 FPS |
+| Dark Souls: Prepare to Die Edition | 30 FPS |
 | Grand Theft Auto IV | 30+ FPS |
 
 On the AYN Thor at 1x resolution. Frame rates may vary by scene. Games not listed may not run or may have problems.
@@ -314,6 +316,7 @@ AYN Thor のような Android 携帯ゲーム機に合わせて最適化して�
 | スパイダーマン シャッタード・ディメンション | 30FPS |
 | LEGO マーベル スーパー・ヒーローズ | 30FPS |
 | State of Decay | 30FPS |
+| ダークソウル | 30FPS |
 | グランド・セフト・オートIV | 30+FPS |
 
 AYN Thor、解像度 1 倍での値で、場面によって変わることがあります。一覧にないゲームは、起動しないか問題が起きる場合があります。
@@ -431,6 +434,7 @@ aedurappa
 | Spider-Man: Shattered Dimensions | 30 FPS |
 | LEGO Marvel Super Heroes | 30 FPS |
 | State of Decay | 30 FPS |
+| Dark Souls: Prepare to Die Edition | 30 FPS |
 | Grand Theft Auto IV | 30+ FPS |
 
 Đo trên AYN Thor ở độ phân giải 1x, có thể thay đổi tùy cảnh. Game không có trong danh sách có thể không chạy hoặc gặp lỗi.
@@ -548,6 +552,7 @@ Está optimizado para consolas portátiles Android como la AYN Thor.
 | Spider-Man: Shattered Dimensions | 30 FPS |
 | LEGO Marvel Super Heroes | 30 FPS |
 | State of Decay | 30 FPS |
+| Dark Souls: Prepare to Die Edition | 30 FPS |
 | Grand Theft Auto IV | 30+ FPS |
 
 En la AYN Thor a resolución 1x. La tasa de fotogramas puede variar según la escena. Los juegos que no aparecen pueden no funcionar o tener problemas.
