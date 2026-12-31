@@ -21,11 +21,15 @@ AYN Thor 같은 안드로이드 휴대용 게임기에 맞춰 최적화했습니
 - 다른 Turnip 드라이버(ZIP)를 추가해 쓸 수도 있습니다.
 
 **화면**
-- 내부 해상도 0.5배~2배
-- 업스케일링: AMD CAS, AMD FSR 1, Snapdragon GSR
+- 업스케일링: AMD CAS, AMD FSR 1, Snapdragon GSR, NVIDIA Image Scaling, 란초스. 배율 1.25배~3배
+- 화면 필터: CRT 모니터, 스캔라인
 - 안티앨리어싱: FXAA, SMAA
 - 프레임 생성(LSFG) 2배~4배. 직접 구입한 Lossless Scaling의 Lossless.dll이 필요합니다.
 - 30프레임으로 제한된 게임의 60프레임 해제
+- 30프레임 제한: 제한(들쭉날쭉한 게임 고정), 스킵(60fps 게임의 부담 줄이기)
+
+**소리**
+- 게임별 음량 키우기·줄이기, 음량 자동 맞춤, 소리 크기 고르게, 대사 키우기(5.1), 모노, 좌우 바꾸기, 소리 지연
 
 **게임**
 - 게임 업데이트와 DLC 설치
@@ -35,6 +39,9 @@ AYN Thor 같은 안드로이드 휴대용 게임기에 맞춰 최적화했습니
 - Xbox 프로필 여러 개, 세이브는 프로필마다 따로 저장
 - 상태 저장·불러오기: 게임마다 슬롯 5개, 핫키 모드와 메뉴 모드
 - 여러 장짜리 게임은 하나로 보여 주고 디스크 교체도 지원
+- 기본 게임 폴더와 보조 게임 폴더(SD 카드, USB 메모리)
+- 설치 디스크가 있는 게임은 엑스박스처럼 설치하고 실행
+- XBLA 체험판을 정식판으로 실행
 
 **아래 화면 (AYN Thor 같은 두 화면 기기)**
 - 게임 중 아래 화면에 FPS·사용률 정보와 설정을 띄웁니다.
@@ -139,11 +146,15 @@ It is optimized for Android gaming handhelds such as the AYN Thor.
 - Other Turnip drivers (ZIP) can be added too.
 
 **Picture**
-- Internal resolution from 0.5x to 2x
-- Upscaling: AMD CAS, AMD FSR 1, Snapdragon GSR
+- Upscaling: AMD CAS, AMD FSR 1, Snapdragon GSR, NVIDIA Image Scaling, Lanczos. Scale from 1.25x to 3x
+- Screen filters: CRT monitor, scanlines
 - Anti-aliasing: FXAA, SMAA
 - Frame generation (LSFG) from 2x to 4x. Needs Lossless.dll from your own copy of Lossless Scaling.
 - 60 FPS unlock for games limited to 30 FPS
+- 30 FPS limit: Limit (holds uneven games at 30), Skip (lightens the load of 60 FPS games)
+
+**Sound**
+- Volume up or down for each game, automatic volume, even loudness, louder dialogue (5.1), mono, swap left and right, sound latency
 
 **Games**
 - Installation of game updates and DLC
@@ -153,6 +164,9 @@ It is optimized for Android gaming handhelds such as the AYN Thor.
 - Several Xbox profiles, each with its own saves
 - Save states: 5 slots per game, with a hotkey mode and a menu mode
 - Games on several discs shown as one, with disc changes
+- A main games folder and extra games folders (SD card, USB drive)
+- Games with an install disc are installed first, as on the Xbox
+- XBLA trials run as the full game
 
 **Lower screen (dual-screen devices such as the AYN Thor)**
 - FPS and usage information and settings on the lower screen during play
@@ -257,11 +271,15 @@ AYN Thor のような Android 携帯ゲーム機に合わせて最適化して�
 - 他の Turnip ドライバー (ZIP) を追加して使うこともできます。
 
 **画面**
-- 内部解像度 0.5 倍〜2 倍
-- アップスケーリング: AMD CAS、AMD FSR 1、Snapdragon GSR
+- アップスケーリング: AMD CAS、AMD FSR 1、Snapdragon GSR、NVIDIA Image Scaling、Lanczos。倍率 1.25 倍〜3 倍
+- 画面フィルター: CRT モニター、スキャンライン
 - アンチエイリアス: FXAA、SMAA
 - フレーム生成 (LSFG) 2 倍〜4 倍。ご自身で購入した Lossless Scaling の Lossless.dll が必要です。
 - 30 フレームに制限されたゲームの 60 フレーム解除
+- 30 フレーム制限: 制限 (フレームが不安定なゲームを固定)、スキップ (60fps ゲームの負荷を軽減)
+
+**サウンド**
+- ゲームごとの音量の上げ下げ、音量の自動調整、音量を均一に、セリフを大きく (5.1)、モノラル、左右入れ替え、音の遅延
 
 **ゲーム**
 - ゲームのアップデートと DLC のインストール
@@ -271,6 +289,9 @@ AYN Thor のような Android 携帯ゲーム機に合わせて最適化して�
 - 複数の Xbox プロフィール。セーブデータはプロフィールごとに保存
 - ステートセーブ・ロード: ゲームごとにスロット 5 つ、ホットキーモードとメニューモード
 - 複数ディスクのゲームはひとつにまとめて表示し、ディスク交換にも対応
+- 基本のゲームフォルダーと追加のゲームフォルダー (SD カード、USB メモリー)
+- インストールディスクのあるゲームは Xbox と同じようにインストールしてから起動
+- XBLA の体験版を製品版として起動
 
 **下画面 (AYN Thor などの 2 画面端末)**
 - プレイ中、下画面に FPS・使用率の情報と設定を表示します。
@@ -375,11 +396,15 @@ aedurappa
 - Cũng có thể thêm các driver Turnip khác (ZIP).
 
 **Hình ảnh**
-- Độ phân giải nội bộ từ 0.5x đến 2x
-- Nâng cấp hình ảnh: AMD CAS, AMD FSR 1, Snapdragon GSR
+- Nâng cấp hình ảnh: AMD CAS, AMD FSR 1, Snapdragon GSR, NVIDIA Image Scaling, Lanczos. Tỉ lệ từ 1.25x đến 3x
+- Bộ lọc màn hình: màn hình CRT, scanline
 - Khử răng cưa: FXAA, SMAA
 - Tạo khung hình (LSFG) từ 2x đến 4x. Cần file Lossless.dll từ bản Lossless Scaling do chính bạn mua.
 - Mở khóa 60 FPS cho các game bị giới hạn ở 30 FPS
+- Giới hạn 30 FPS: Giới hạn (giữ ở 30 cho game có khung hình không đều), Bỏ khung (giảm tải cho game 60 FPS)
+
+**Âm thanh**
+- Tăng giảm âm lượng cho từng game, tự động cân âm lượng, cân bằng độ lớn, tăng lời thoại (5.1), mono, đổi trái phải, độ trễ âm thanh
 
 **Game**
 - Cài đặt bản cập nhật game và DLC
@@ -389,6 +414,9 @@ aedurappa
 - Nhiều hồ sơ Xbox, mỗi hồ sơ có file save riêng
 - Lưu trạng thái (save state): 5 ô cho mỗi game, chế độ phím tắt và chế độ menu
 - Game nhiều đĩa được gộp làm một, có hỗ trợ đổi đĩa
+- Thư mục game chính và các thư mục game phụ (thẻ SD, USB)
+- Game có đĩa cài đặt được cài trước rồi mới chạy, giống như trên Xbox
+- Chạy bản dùng thử XBLA như bản đầy đủ
 
 **Màn hình dưới (thiết bị hai màn hình như AYN Thor)**
 - Hiển thị thông tin FPS, mức sử dụng và cài đặt trên màn hình dưới khi chơi
@@ -493,11 +521,15 @@ Está optimizado para consolas portátiles Android como la AYN Thor.
 - También se pueden añadir otros drivers Turnip (ZIP).
 
 **Imagen**
-- Resolución interna de 0.5x a 2x
-- Escalado: AMD CAS, AMD FSR 1, Snapdragon GSR
+- Escalado: AMD CAS, AMD FSR 1, Snapdragon GSR, NVIDIA Image Scaling, Lanczos. Escala de 1.25x a 3x
+- Filtros de pantalla: monitor CRT, líneas de escaneo
 - Antialiasing: FXAA, SMAA
 - Generación de fotogramas (LSFG) de 2x a 4x. Necesita el Lossless.dll de tu propia copia de Lossless Scaling.
 - Desbloqueo a 60 FPS para juegos limitados a 30 FPS
+- Límite de 30 FPS: Limitar (fija a 30 los juegos irregulares), Saltar (aligera la carga de los juegos a 60 FPS)
+
+**Sonido**
+- Subir o bajar el volumen de cada juego, volumen automático, volumen uniforme, diálogos más altos (5.1), mono, intercambiar izquierda y derecha, latencia del sonido
 
 **Juegos**
 - Instalación de actualizaciones y DLC
@@ -507,6 +539,9 @@ Está optimizado para consolas portátiles Android como la AYN Thor.
 - Varios perfiles de Xbox, cada uno con sus propias partidas guardadas
 - Estados guardados: 5 ranuras por juego, con modo de atajos y modo de menú
 - Los juegos de varios discos se muestran como uno solo, con cambio de disco
+- Carpeta de juegos principal y carpetas adicionales (tarjeta SD, memoria USB)
+- Los juegos con disco de instalación se instalan primero, como en Xbox
+- Las demos de XBLA se inician como juego completo
 
 **Pantalla inferior (dispositivos de dos pantallas como la AYN Thor)**
 - Información de FPS y uso, y ajustes en la pantalla inferior durante el juego
