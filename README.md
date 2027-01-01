@@ -1,5 +1,9 @@
 # 360 Bones
 
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20development-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/aedurappa)
+
+Voluntary tips help support ongoing development, testing hardware, and maintenance. Thank you for your support!
+
 **한국어** · [English](#english) · [日本語](#japanese) · [Tiếng Việt](#tieng-viet) · [Español](#espanol)
 
 <a id="korean"></a>
